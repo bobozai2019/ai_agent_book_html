@@ -1,0 +1,338 @@
+{
+  "source": "C:\\Users\\MECHREVO\\Downloads\\ai-agent-book-main (1)\\ai-agent-book-main\\book\\chapter9.md",
+  "title": "多模态与实时交互",
+  "content_units": 24812,
+  "heading_count": 28,
+  "images": [
+    "images/fig9-1.svg",
+    "images/fig9-2.svg",
+    "images/fig9-3.svg",
+    "images/fig9-4.svg",
+    "images/fig9-5.svg",
+    "images/fig9-6.svg",
+    "images/fig9-7.svg",
+    "images/fig9-8.svg",
+    "images/fig9-9.svg",
+    "images/fig9-10.svg",
+    "images/fig9-11.svg",
+    "images/fig9-12.svg",
+    "images/fig9-13.svg"
+  ],
+  "code_blocks": 3,
+  "table_rows": 0,
+  "sections": [
+    {
+      "level": 1,
+      "title": "多模态与实时交互",
+      "line": 1,
+      "end_line": 17,
+      "content_units": 1031,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "语音：最自然的人机接口",
+      "line": 18,
+      "end_line": 25,
+      "content_units": 378,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "语音架构的三种范式",
+      "line": 26,
+      "end_line": 39,
+      "content_units": 669,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "范式一 · 级联流水线（Cascading）",
+      "line": 40,
+      "end_line": 91,
+      "content_units": 1777,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "级联流水线的全链路流式化",
+      "line": 92,
+      "end_line": 103,
+      "content_units": 456,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "流式语音感知：替代 VAD + ASR",
+      "line": 104,
+      "end_line": 146,
+      "content_units": 2187,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "范式二 · 端到端全模态模型（Omni）",
+      "line": 147,
+      "end_line": 171,
+      "content_units": 1950,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "范式三 · 全双工交互模型（Full-Duplex / Interactive）",
+      "line": 172,
+      "end_line": 189,
+      "content_units": 1440,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "思考架构的取舍：从分离到统一",
+      "line": 190,
+      "end_line": 197,
+      "content_units": 527,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "方案一：快思考应付，慢思考回答",
+      "line": 198,
+      "end_line": 217,
+      "content_units": 505,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "方案二：快思考交互，慢思考提醒",
+      "line": 218,
+      "end_line": 225,
+      "content_units": 517,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "方案三：端到端思考与表达统一（以 Step-Audio R1 为例）",
+      "line": 226,
+      "end_line": 273,
+      "content_units": 1912,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "快慢之间的接口：文本之外还能传什么",
+      "line": 274,
+      "end_line": 285,
+      "content_units": 652,
+      "interaction_hints": [
+        "component assembly or layered stack"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "更像人的语音合成",
+      "line": 286,
+      "end_line": 305,
+      "content_units": 763,
+      "interaction_hints": [
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Computer Use：GUI 自动化 Agent",
+      "line": 306,
+      "end_line": 324,
+      "content_units": 524,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "动作空间设计",
+      "line": 325,
+      "end_line": 345,
+      "content_units": 392,
+      "interaction_hints": [
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "视觉定位（Grounding）",
+      "line": 346,
+      "end_line": 395,
+      "content_units": 1654,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "能看动画、能听声音的 Computer Use Agent",
+      "line": 396,
+      "end_line": 405,
+      "content_units": 730,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "移动端：生态壁垒比技术更难",
+      "line": 406,
+      "end_line": 415,
+      "content_units": 489,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "实时性：尚未解决的核心挑战",
+      "line": 416,
+      "end_line": 427,
+      "content_units": 998,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "机器人操作：从实时控制到训练与泛化",
+      "line": 428,
+      "end_line": 433,
+      "content_units": 266,
+      "interaction_hints": [
+        "component assembly or layered stack"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "硬件不是瓶颈，算法才是",
+      "line": 434,
+      "end_line": 447,
+      "content_units": 530,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "双层架构：规划与控制的分离",
+      "line": 448,
+      "end_line": 461,
+      "content_units": 993,
+      "interaction_hints": [
+        "component assembly or layered stack"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "长程规划：从 VLM 到专用具身思考模型",
+      "line": 462,
+      "end_line": 473,
+      "content_units": 395,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "VLA 控制：从演示数据到跨具身泛化",
+      "line": 474,
+      "end_line": 493,
+      "content_units": 911,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Sim2Real Transfer：从仿真到现实的鸿沟",
+      "line": 494,
+      "end_line": 523,
+      "content_units": 801,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "本章小结",
+      "line": 524,
+      "end_line": 527,
+      "content_units": 205,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "思考题",
+      "line": 528,
+      "end_line": 538,
+      "content_units": 858,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix"
+      ]
+    }
+  ]
+}

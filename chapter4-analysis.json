@@ -1,0 +1,319 @@
+{
+  "source": "C:\\Users\\MECHREVO\\Downloads\\ai-agent-book-main (1)\\ai-agent-book-main\\book\\chapter4.md",
+  "title": "工具",
+  "content_units": 25586,
+  "heading_count": 24,
+  "images": [
+    "images/fig4-1.svg",
+    "images/fig4-2.svg",
+    "images/fig4-3.svg",
+    "images/fig4-4.svg",
+    "images/fig4-5.svg",
+    "images/fig4-6.svg",
+    "images/fig4-7.svg"
+  ],
+  "code_blocks": 2,
+  "table_rows": 14,
+  "sections": [
+    {
+      "level": 1,
+      "title": "工具",
+      "line": 1,
+      "end_line": 11,
+      "content_units": 491,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "工具的分类",
+      "line": 12,
+      "end_line": 38,
+      "content_units": 932,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "工具设计的通用原则",
+      "line": 39,
+      "end_line": 40,
+      "content_units": 0,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "能力表达形式的选择：专用工具还是 Skill + 通用执行器",
+      "line": 41,
+      "end_line": 55,
+      "content_units": 513,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "工具粒度的权衡：整合与分离",
+      "line": 56,
+      "end_line": 63,
+      "content_units": 341,
+      "interaction_hints": [
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "工具的通用性设计",
+      "line": 64,
+      "end_line": 71,
+      "content_units": 345,
+      "interaction_hints": [
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "工具描述的艺术",
+      "line": 72,
+      "end_line": 87,
+      "content_units": 793,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "参数传递的保真性",
+      "line": 88,
+      "end_line": 99,
+      "content_units": 711,
+      "interaction_hints": [
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "工具设计的演进",
+      "line": 100,
+      "end_line": 107,
+      "content_units": 661,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "工具生态：MCP 与工具选择的挑战",
+      "line": 108,
+      "end_line": 144,
+      "content_units": 2563,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "感知工具",
+      "line": 145,
+      "end_line": 176,
+      "content_units": 1039,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "执行工具",
+      "line": 177,
+      "end_line": 281,
+      "content_units": 4431,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "协作工具",
+      "line": 282,
+      "end_line": 344,
+      "content_units": 1489,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "事件驱动的异步 Agent",
+      "line": 345,
+      "end_line": 348,
+      "content_units": 109,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "为什么需要异步",
+      "line": 349,
+      "end_line": 362,
+      "content_units": 612,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "从 OpenClaw 看事件驱动的现实需求",
+      "line": 363,
+      "end_line": 384,
+      "content_units": 1020,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "事件触发工具",
+      "line": 385,
+      "end_line": 396,
+      "content_units": 687,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "用户沟通工具",
+      "line": 397,
+      "end_line": 412,
+      "content_units": 755,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "虚拟身份与隔离执行环境",
+      "line": 413,
+      "end_line": 426,
+      "content_units": 919,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "事件处理机制",
+      "line": 427,
+      "end_line": 501,
+      "content_units": 2152,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "工程实现：如何让同步模型支持异步打断",
+      "line": 502,
+      "end_line": 561,
+      "content_units": 1531,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "深层矛盾与未来方向",
+      "line": 562,
+      "end_line": 604,
+      "content_units": 1801,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "本章小结",
+      "line": 605,
+      "end_line": 624,
+      "content_units": 811,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "思考题",
+      "line": 625,
+      "end_line": 633,
+      "content_units": 687,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    }
+  ]
+}

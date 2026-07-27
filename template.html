@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI Agent 入门第一章交互式学习网页">
+  <title>AI Agent 入门 · 交互学习版</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="anatomy.css">
+  <link rel="stylesheet" href="composition.css">
+</head>
+<body>
+  <div class="reading-progress"><span id="progressBar"></span></div>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark">A</span><span><strong>Agent Lab</strong><small>第一章 · 交互学习版</small></span></a>
+    <div class="top-actions"><button class="icon-button" id="focusToggle">专注</button><button class="icon-button" id="fontDecrease">A−</button><button class="icon-button" id="fontIncrease">A+</button><button class="icon-button" id="themeToggle">☀</button></div>
+  </header>
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-heading"><span>学习导航</span><button id="sidebarClose">×</button></div>
+    <div class="chapter-progress"><div><span>本章进度</span><strong id="progressText">0%</strong></div><div class="progress-track"><span id="sidebarProgress"></span></div></div>
+    <nav id="toc"></nav>
+  </aside>
+  <button class="mobile-menu" id="mobileMenu">目录</button>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow hero-glow-one"></div><div class="hero-glow hero-glow-two"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>INTERACTIVE CHAPTER 01</p>
+        <h1>看懂 AI Agent<br><em>如何思考与行动</em></h1>
+        <p class="hero-description">把静态章节变成一条可以探索、操作与复习的学习路径。</p>
+        <div class="hero-actions"><a class="primary-button" href="#agent-llm">开始学习 <span>→</span></a><button class="secondary-button" id="resumeButton">继续上次进度</button></div>
+        <div class="hero-stats"><div><strong>3</strong><span>核心组件</span></div><div><strong>3</strong><span>动手实验</span></div><div><strong>1</strong><span>完整认知地图</span></div></div>
+      </div>
+      <div class="agent-orbit">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <button class="orbit-node node-llm" data-concept="llm"><span>LLM</span><small>大脑</small></button>
+        <button class="orbit-node node-context" data-concept="context"><span>上下文</span><small>眼睛</small></button>
+        <button class="orbit-node node-tools" data-concept="tools"><span>工具</span><small>手脚</small></button>
+        <div class="agent-core"><span>AI</span><strong>AGENT</strong><small>感知 · 决策 · 行动</small></div>
+      </div>
+    </section>
+
+    <section class="concept-stage" id="conceptStage">
+      <div class="section-kicker">先建立直觉</div><h2>Agent = 大脑 + 眼睛 + 手脚</h2><p>点击卡片，观察三个组件如何形成完整的智能系统。</p>
+      <div class="concept-grid">
+        <button class="concept-card active" data-concept="llm"><span class="concept-number">01</span><span class="concept-icon">◎</span><strong>LLM</strong><small>理解意图、规划步骤、做出判断</small></button>
+        <button class="concept-card" data-concept="context"><span class="concept-number">02</span><span class="concept-icon">◉</span><strong>上下文</strong><small>提供环境、记忆、知识与任务状态</small></button>
+        <button class="concept-card" data-concept="tools"><span class="concept-number">03</span><span class="concept-icon">↗</span><strong>工具</strong><small>把模型决策转化为真实世界的动作</small></button>
+      </div><div class="concept-detail" id="conceptDetail"></div>
+    </section>
+
+    <section class="react-lab">
+      <div class="lab-copy"><div class="section-kicker">交互演示</div><h2>运行一次 ReAct 循环</h2><p>Agent 在推理和行动之间循环，并根据观察结果调整下一步。</p><button class="primary-button" id="runReact">运行演示 <span>▶</span></button></div>
+      <div class="react-console"><div class="console-bar"><span></span><span></span><span></span><small>agent_trace.log</small></div><ol id="reactSteps"><li><span>THOUGHT</span><p>先拆解任务，确定需要查询的数据。</p></li><li><span>ACTION</span><p>调用工具，获取实时信息。</p></li><li><span>OBSERVATION</span><p>读取工具结果，检查是否足够。</p></li><li><span>ANSWER</span><p>整合证据，生成最终答案。</p></li></ol></div>
+    </section>
+
+    <div class="content-layout"><article class="article" id="article">{{ARTICLE}}</article><aside class="study-rail"><div class="study-card sticky-card"><span class="study-label">当前概念</span><strong id="currentSection">AI Agent 入门</strong><p id="currentHint">向下阅读，目录会自动跟随。</p></div><div class="study-card"><span class="study-label">学习建议</span><p>第一次先建立整体印象，不必记住所有框架名称。</p></div></aside></div>
+
+    <section class="checkpoint"><div><div class="section-kicker">学习检查点</div><h2>你掌握核心公式了吗？</h2><p>选择 Agent 能够自主完成任务的三个基础组成部分。</p></div><div class="quiz-options" id="quizOptions"><button data-correct="true">LLM + 上下文 + 工具</button><button data-correct="false">数据 + 算力 + 网络</button><button data-correct="false">提示词 + 页面 + 数据库</button></div><p class="quiz-result" id="quizResult"></p></section>
+    <footer><div><strong>Chapter 01</strong><span>AI Agent 入门 · 交互学习版</span></div><button id="backToTop">返回顶部 ↑</button></footer>
+  </main>
+  <div class="toast" id="toast"></div><script src="script.js"></script>
+</body>
+</html>

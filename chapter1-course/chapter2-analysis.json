@@ -1,0 +1,546 @@
+{
+  "source": "C:\\Users\\MECHREVO\\Downloads\\ai-agent-book-main (1)\\ai-agent-book-main\\book\\chapter2.md",
+  "title": "上下文工程",
+  "content_units": 35464,
+  "heading_count": 43,
+  "images": [
+    "images/fig2-1.svg",
+    "images/fig2-2.svg",
+    "images/fig2-3.svg",
+    "images/fig2-4.svg",
+    "images/fig2-5.svg",
+    "images/fig2-6.svg",
+    "images/fig2-7.png",
+    "images/fig2-8.svg",
+    "images/fig2-9.svg",
+    "images/fig2-10.svg",
+    "images/fig2-11.svg",
+    "images/fig2-12.svg",
+    "images/fig2-13.svg",
+    "images/fig2-14.svg",
+    "images/fig2-15.svg",
+    "images/fig2-16.svg",
+    "images/fig2-17.svg"
+  ],
+  "code_blocks": 13,
+  "table_rows": 0,
+  "sections": [
+    {
+      "level": 1,
+      "title": "上下文工程",
+      "line": 1,
+      "end_line": 6,
+      "content_units": 261,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "上下文：决定 Agent 能力上限的关键",
+      "line": 7,
+      "end_line": 31,
+      "content_units": 1169,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Agent 如何调用大模型：理解 API 的上下文结构",
+      "line": 32,
+      "end_line": 35,
+      "content_units": 66,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "消息的四种角色",
+      "line": 36,
+      "end_line": 46,
+      "content_units": 284,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "单轮对话：最简单的 API 调用",
+      "line": 47,
+      "end_line": 83,
+      "content_units": 261,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "带工具调用的多轮交互：Agent 的核心循环",
+      "line": 84,
+      "end_line": 233,
+      "content_units": 998,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "用代码实现 Agent 的核心循环",
+      "line": 234,
+      "end_line": 352,
+      "content_units": 651,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "从 API 视角看上下文的构成",
+      "line": 353,
+      "end_line": 398,
+      "content_units": 1624,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "KV Cache 友好的上下文设计",
+      "line": 399,
+      "end_line": 465,
+      "content_units": 2530,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "从 API 消息到模型 Token：Chat Template",
+      "line": 466,
+      "end_line": 485,
+      "content_units": 871,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "KV Cache 的原理与约束",
+      "line": 486,
+      "end_line": 515,
+      "content_units": 1880,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "KV Cache 与 Prompt Cache：两个层级的缓存",
+      "line": 516,
+      "end_line": 521,
+      "content_units": 385,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "缓存作为架构约束",
+      "line": 522,
+      "end_line": 537,
+      "content_units": 758,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "KV Cache 未必是一次性的：可编辑、可组合的“笔记”",
+      "line": 538,
+      "end_line": 557,
+      "content_units": 1358,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "提示工程：优化系统提示词",
+      "line": 558,
+      "end_line": 565,
+      "content_units": 204,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "语气与风格：系统提示词的“人格”",
+      "line": 566,
+      "end_line": 569,
+      "content_units": 159,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "结构化提示：系统提示词的“格式”",
+      "line": 570,
+      "end_line": 575,
+      "content_units": 192,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "流程驱动 vs 规则堆砌：系统提示词的“组织方式”",
+      "line": 576,
+      "end_line": 604,
+      "content_units": 314,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "业务规则细化：系统提示词的“内容”",
+      "line": 605,
+      "end_line": 624,
+      "content_units": 878,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Few-shot 示例：何时给模型看例子",
+      "line": 625,
+      "end_line": 632,
+      "content_units": 439,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "工具定义的设计",
+      "line": 633,
+      "end_line": 652,
+      "content_units": 863,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "提示注入：上下文安全的核心威胁",
+      "line": 653,
+      "end_line": 686,
+      "content_units": 1551,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "动态提示词与 Agent Skills",
+      "line": 687,
+      "end_line": 697,
+      "content_units": 213,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Skills：领域能力的可组合单元",
+      "line": 698,
+      "end_line": 719,
+      "content_units": 1105,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Skills 的实现方式与权衡",
+      "line": 720,
+      "end_line": 742,
+      "content_units": 1245,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Skills 与工具的关系",
+      "line": 743,
+      "end_line": 760,
+      "content_units": 437,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Agent 状态栏：通过元信息增强 Agent 轨迹管理",
+      "line": 761,
+      "end_line": 774,
+      "content_units": 563,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Agent 状态栏的理论基础",
+      "line": 775,
+      "end_line": 839,
+      "content_units": 3303,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Agent 状态栏的构成",
+      "line": 840,
+      "end_line": 853,
+      "content_units": 578,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Agent 状态栏在上下文中的具体位置",
+      "line": 854,
+      "end_line": 884,
+      "content_units": 514,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "状态更新的两种实现与缓存代价",
+      "line": 885,
+      "end_line": 913,
+      "content_units": 1335,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "从读数到策略：Agent 的物理时间感知",
+      "line": 914,
+      "end_line": 929,
+      "content_units": 1253,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "设计哲学",
+      "line": 930,
+      "end_line": 933,
+      "content_units": 101,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "上下文压缩策略",
+      "line": 934,
+      "end_line": 937,
+      "content_units": 113,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "为什么需要压缩：不只是长度问题",
+      "line": 938,
+      "end_line": 951,
+      "content_units": 505,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "上下文学习的内部机制：检索而非推理",
+      "line": 952,
+      "end_line": 978,
+      "content_units": 1437,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "压缩与 KV Cache：看似矛盾，实则互补",
+      "line": 979,
+      "end_line": 1014,
+      "content_units": 1418,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "生产级的分层压缩机制",
+      "line": 1015,
+      "end_line": 1026,
+      "content_units": 583,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "压缩策略的设计原则",
+      "line": 1027,
+      "end_line": 1035,
+      "content_units": 303,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "对 Agent 架构设计的启示",
+      "line": 1036,
+      "end_line": 1051,
+      "content_units": 438,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "隔离优于压缩：子 Agent 上下文隔离",
+      "line": 1052,
+      "end_line": 1059,
+      "content_units": 485,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "本章小结",
+      "line": 1060,
+      "end_line": 1069,
+      "content_units": 730,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "思考题",
+      "line": 1070,
+      "end_line": 1080,
+      "content_units": 639,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    }
+  ]
+}

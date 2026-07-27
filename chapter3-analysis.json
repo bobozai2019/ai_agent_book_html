@@ -1,0 +1,378 @@
+{
+  "source": "C:\\Users\\MECHREVO\\Downloads\\ai-agent-book-main (1)\\ai-agent-book-main\\book\\chapter3.md",
+  "title": "用户记忆和知识库",
+  "content_units": 29327,
+  "heading_count": 30,
+  "images": [
+    "images/fig3-1.svg",
+    "images/fig3-2.svg",
+    "images/fig3-3.svg",
+    "images/fig3-4.svg",
+    "images/fig3-5.svg",
+    "images/fig3-6.svg",
+    "images/fig3-7.svg",
+    "images/fig3-8.svg",
+    "images/fig3-9.svg",
+    "images/fig3-10.svg",
+    "images/fig3-11.svg",
+    "images/fig3-12.svg",
+    "images/fig3-13.svg",
+    "images/fig3-14.svg",
+    "images/fig3-15.svg"
+  ],
+  "code_blocks": 10,
+  "table_rows": 10,
+  "sections": [
+    {
+      "level": 1,
+      "title": "用户记忆和知识库",
+      "line": 1,
+      "end_line": 14,
+      "content_units": 367,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "用户记忆系统",
+      "line": 15,
+      "end_line": 44,
+      "content_units": 579,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "记忆能力的评估：三层次框架",
+      "line": 45,
+      "end_line": 73,
+      "content_units": 1299,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "记忆的层次结构",
+      "line": 74,
+      "end_line": 89,
+      "content_units": 560,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "用户记忆的四种存储格式",
+      "line": 90,
+      "end_line": 119,
+      "content_units": 1495,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "进阶表示：从可执行代码到参数化记忆",
+      "line": 120,
+      "end_line": 187,
+      "content_units": 2116,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "用户记忆的认知科学基础",
+      "line": 188,
+      "end_line": 209,
+      "content_units": 715,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "记忆框架案例",
+      "line": 210,
+      "end_line": 238,
+      "content_units": 1326,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "记忆压缩与整理机制",
+      "line": 239,
+      "end_line": 252,
+      "content_units": 592,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "隐私保护：日志脱敏",
+      "line": 253,
+      "end_line": 264,
+      "content_units": 415,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "RAG 基础：构建 Agent 的知识获取管道",
+      "line": 265,
+      "end_line": 313,
+      "content_units": 735,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "文档分块（Chunking）",
+      "line": 314,
+      "end_line": 329,
+      "content_units": 651,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "稠密嵌入：从词汇关联到语义理解",
+      "line": 330,
+      "end_line": 347,
+      "content_units": 827,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "从 Word2Vec 到上下文感知",
+      "line": 348,
+      "end_line": 375,
+      "content_units": 713,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "稀疏嵌入：精确匹配的关键词检索",
+      "line": 376,
+      "end_line": 383,
+      "content_units": 187,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "从 TF-IDF 到 BM25",
+      "line": 384,
+      "end_line": 416,
+      "content_units": 1427,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "混合检索：两全其美的艺术",
+      "line": 417,
+      "end_line": 456,
+      "content_units": 1955,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "多模态信息提取：超越文本的界限",
+      "line": 457,
+      "end_line": 460,
+      "content_units": 136,
+      "interaction_hints": [
+        "component assembly or layered stack"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "原生多模态处理：统一的语义空间",
+      "line": 461,
+      "end_line": 464,
+      "content_units": 297,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "提取为文本：低成本方案",
+      "line": 465,
+      "end_line": 468,
+      "content_units": 139,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "工具化分析：按需深入方案",
+      "line": 469,
+      "end_line": 480,
+      "content_units": 383,
+      "interaction_hints": [
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "超越扁平文本：知识的组织与检索",
+      "line": 481,
+      "end_line": 496,
+      "content_units": 1403,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "结构化索引：从信息检索到知识建模",
+      "line": 497,
+      "end_line": 534,
+      "content_units": 1868,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "文件系统范式：用目录结构组织知识",
+      "line": 535,
+      "end_line": 555,
+      "content_units": 1098,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "知识库的时效与治理",
+      "line": 556,
+      "end_line": 565,
+      "content_units": 682,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "智能体化 RAG：将知识检索工具化的范式转变",
+      "line": 566,
+      "end_line": 621,
+      "content_units": 2443,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "RAG 技巧：上下文感知检索",
+      "line": 622,
+      "end_line": 664,
+      "content_units": 2159,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "从数据集中提取深度知识：从信息检索到知识发现",
+      "line": 665,
+      "end_line": 693,
+      "content_units": 1297,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "本章小结",
+      "line": 694,
+      "end_line": 705,
+      "content_units": 534,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "思考题",
+      "line": 706,
+      "end_line": 717,
+      "content_units": 608,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    }
+  ]
+}

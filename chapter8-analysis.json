@@ -1,0 +1,290 @@
+{
+  "source": "C:\\Users\\MECHREVO\\Downloads\\ai-agent-book-main (1)\\ai-agent-book-main\\book\\chapter8.md",
+  "title": "Agent 的自我进化",
+  "content_units": 18675,
+  "heading_count": 23,
+  "images": [
+    "images/fig8-1.svg",
+    "images/fig8-2.svg",
+    "images/fig8-3.svg",
+    "images/fig8-4.svg",
+    "images/fig8-5.svg",
+    "images/fig8-6.svg",
+    "images/fig8-7.svg"
+  ],
+  "code_blocks": 0,
+  "table_rows": 11,
+  "sections": [
+    {
+      "level": 1,
+      "title": "Agent 的自我进化",
+      "line": 1,
+      "end_line": 8,
+      "content_units": 425,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "为什么 Agent 不会自动学习",
+      "line": 9,
+      "end_line": 20,
+      "content_units": 780,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "三种学习范式与自我进化的定位",
+      "line": 21,
+      "end_line": 46,
+      "content_units": 1572,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "为什么 Agent 要从经验中学习：从 “聪明” 到 “熟练”",
+      "line": 47,
+      "end_line": 50,
+      "content_units": 241,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "从经验中学习",
+      "line": 51,
+      "end_line": 102,
+      "content_units": 2546,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "从失败中学习",
+      "line": 103,
+      "end_line": 110,
+      "content_units": 449,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Skills：将领域知识外部化为结构化能力",
+      "line": 111,
+      "end_line": 124,
+      "content_units": 778,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "睡眠学习：用户记忆的自主进化",
+      "line": 125,
+      "end_line": 142,
+      "content_units": 1458,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "系统提示词的自动优化",
+      "line": 143,
+      "end_line": 178,
+      "content_units": 1935,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "长任务的跨会话续跑（工程支撑附论）",
+      "line": 179,
+      "end_line": 184,
+      "content_units": 477,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "主动工具发现",
+      "line": 185,
+      "end_line": 188,
+      "content_units": 139,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "现有工具发现方法",
+      "line": 189,
+      "end_line": 221,
+      "content_units": 1587,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Skills：把工具发现变成“按需查阅”",
+      "line": 222,
+      "end_line": 233,
+      "content_units": 808,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "从工具使用者到工具创造者",
+      "line": 234,
+      "end_line": 237,
+      "content_units": 59,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "预定义工具集的根本性局限",
+      "line": 238,
+      "end_line": 243,
+      "content_units": 232,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "从预定义到自我进化",
+      "line": 244,
+      "end_line": 255,
+      "content_units": 358,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Agent 从网络上自主寻找并执行工具",
+      "line": 256,
+      "end_line": 270,
+      "content_units": 425,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Agent 编写代码生成新工具",
+      "line": 271,
+      "end_line": 280,
+      "content_units": 394,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Voyager：在虚拟世界中持续学习的 Agent",
+      "line": 281,
+      "end_line": 316,
+      "content_units": 1129,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "三层能力的持续积累",
+      "line": 317,
+      "end_line": 326,
+      "content_units": 446,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "自我进化的安全边界",
+      "line": 327,
+      "end_line": 353,
+      "content_units": 1108,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "本章小结",
+      "line": 354,
+      "end_line": 363,
+      "content_units": 462,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "思考题",
+      "line": 364,
+      "end_line": 373,
+      "content_units": 634,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    }
+  ]
+}

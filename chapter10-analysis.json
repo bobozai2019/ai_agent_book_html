@@ -1,0 +1,346 @@
+{
+  "source": "C:\\Users\\MECHREVO\\Downloads\\ai-agent-book-main (1)\\ai-agent-book-main\\book\\chapter10.md",
+  "title": "多 Agent 协作",
+  "content_units": 26545,
+  "heading_count": 26,
+  "images": [
+    "images/fig10-1.svg",
+    "images/fig10-2.svg",
+    "images/fig10-3.svg",
+    "images/fig10-4.svg",
+    "images/fig10-5.svg",
+    "images/fig10-6.svg",
+    "images/fig10-7.svg",
+    "images/fig10-8.svg",
+    "images/fig10-9.svg",
+    "images/fig10-10.svg",
+    "images/fig10-11.svg",
+    "images/fig10-12.svg",
+    "images/fig10-13.svg"
+  ],
+  "code_blocks": 3,
+  "table_rows": 20,
+  "sections": [
+    {
+      "level": 1,
+      "title": "多 Agent 协作",
+      "line": 1,
+      "end_line": 8,
+      "content_units": 497,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "多 Agent 协作的分类框架",
+      "line": 9,
+      "end_line": 12,
+      "content_units": 40,
+      "interaction_hints": [
+        "component assembly or layered stack"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "维度一：上下文是否共享",
+      "line": 13,
+      "end_line": 50,
+      "content_units": 1233,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "维度二：协作拓扑",
+      "line": 51,
+      "end_line": 62,
+      "content_units": 584,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "多 Agent 何时真正优于单 Agent",
+      "line": 63,
+      "end_line": 91,
+      "content_units": 1269,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "共享上下文的多 Agent 协作",
+      "line": 92,
+      "end_line": 95,
+      "content_units": 143,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "多阶段角色转换",
+      "line": 96,
+      "end_line": 150,
+      "content_units": 1372,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "跨领域角色转换",
+      "line": 151,
+      "end_line": 193,
+      "content_units": 879,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "不共享上下文的多 Agent 协作",
+      "line": 194,
+      "end_line": 203,
+      "content_units": 431,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Agent 眼中的文件系统",
+      "line": 204,
+      "end_line": 234,
+      "content_units": 1362,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Agent 间的通信与控制",
+      "line": 235,
+      "end_line": 248,
+      "content_units": 1076,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "对等协作模式：相互制衡与迭代改进",
+      "line": 249,
+      "end_line": 284,
+      "content_units": 1703,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "管理者模式：中心化协调",
+      "line": 285,
+      "end_line": 428,
+      "content_units": 5046,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "去中心化模式：对等移交",
+      "line": 429,
+      "end_line": 468,
+      "content_units": 1999,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "跨组织协作：A2A 协议",
+      "line": 469,
+      "end_line": 478,
+      "content_units": 443,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "多 Agent 协作的失败模式",
+      "line": 479,
+      "end_line": 490,
+      "content_units": 475,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "失败模式一：共享文件系统的并发冲突",
+      "line": 491,
+      "end_line": 508,
+      "content_units": 975,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "失败模式二：错误的级联放大",
+      "line": 509,
+      "end_line": 531,
+      "content_units": 864,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Agent 社会",
+      "line": 532,
+      "end_line": 545,
+      "content_units": 608,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "斯坦福 AI 小镇：生成式 Agent 的社会模拟",
+      "line": 546,
+      "end_line": 587,
+      "content_units": 1516,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Moltbook：当 Agent 拥有自己的社交网络",
+      "line": 588,
+      "end_line": 593,
+      "content_units": 199,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "从虚拟社会到经济竞争：Vending-Bench Arena",
+      "line": 594,
+      "end_line": 607,
+      "content_units": 561,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Agent 经济：Pinchwork 与 RentAHuman",
+      "line": 608,
+      "end_line": 615,
+      "content_units": 312,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "信息不对称下的策略博弈：狼人杀",
+      "line": 616,
+      "end_line": 651,
+      "content_units": 1018,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "本章小结",
+      "line": 652,
+      "end_line": 659,
+      "content_units": 737,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "思考题",
+      "line": 660,
+      "end_line": 671,
+      "content_units": 963,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    }
+  ]
+}

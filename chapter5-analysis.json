@@ -1,0 +1,298 @@
+{
+  "source": "C:\\Users\\MECHREVO\\Downloads\\ai-agent-book-main (1)\\ai-agent-book-main\\book\\chapter5.md",
+  "title": "Coding Agent 与代码生成",
+  "content_units": 31116,
+  "heading_count": 21,
+  "images": [
+    "images/fig5-1.svg",
+    "images/fig5-2.svg",
+    "images/fig5-3.svg",
+    "images/fig5-4.svg",
+    "images/fig5-5.svg",
+    "images/fig5-6.svg",
+    "images/fig5-7.svg",
+    "images/fig5-8.svg",
+    "images/fig5-9.svg",
+    "images/fig5-10.svg",
+    "images/fig5-11.svg"
+  ],
+  "code_blocks": 3,
+  "table_rows": 4,
+  "sections": [
+    {
+      "level": 1,
+      "title": "Coding Agent 与代码生成",
+      "line": 1,
+      "end_line": 12,
+      "content_units": 508,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Coding Agent",
+      "line": 13,
+      "end_line": 14,
+      "content_units": 0,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Coding 是 Agent 的基础能力",
+      "line": 15,
+      "end_line": 53,
+      "content_units": 1116,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "案例：从 Manus 到 OpenClaw——通用 Agent 的 Coding 内核",
+      "line": 54,
+      "end_line": 79,
+      "content_units": 1210,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Sessionless 设计",
+      "line": 80,
+      "end_line": 89,
+      "content_units": 799,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Coding Agent 的安全",
+      "line": 90,
+      "end_line": 143,
+      "content_units": 3693,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Coding Agent 的整体流程",
+      "line": 144,
+      "end_line": 185,
+      "content_units": 1842,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Harness 工程在 Coding Agent 中的实践",
+      "line": 186,
+      "end_line": 230,
+      "content_units": 1835,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "故障与错误恢复",
+      "line": 231,
+      "end_line": 265,
+      "content_units": 2302,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Coding Agent 的实现技巧",
+      "line": 266,
+      "end_line": 308,
+      "content_units": 1645,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Coding Agent 中的搜索工具",
+      "line": 309,
+      "end_line": 332,
+      "content_units": 1161,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Coding Agent 中的文件编辑工具",
+      "line": 333,
+      "end_line": 351,
+      "content_units": 1148,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "代码：通用 Agent 的元能力",
+      "line": 352,
+      "end_line": 370,
+      "content_units": 584,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "代码作为思考工具",
+      "line": 371,
+      "end_line": 410,
+      "content_units": 1207,
+      "interaction_hints": [
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "代码作为业务规则的约束",
+      "line": 411,
+      "end_line": 503,
+      "content_units": 1968,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "代码驱动的多媒体生成",
+      "line": 504,
+      "end_line": 567,
+      "content_units": 2188,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "代码作为系统适配器",
+      "line": 568,
+      "end_line": 608,
+      "content_units": 1486,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "代码作为生成式 UI",
+      "line": 609,
+      "end_line": 687,
+      "content_units": 3319,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "代码创造代码：Agent 自举",
+      "line": 688,
+      "end_line": 739,
+      "content_units": 1507,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "本章小结",
+      "line": 740,
+      "end_line": 758,
+      "content_units": 605,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "思考题",
+      "line": 759,
+      "end_line": 770,
+      "content_units": 835,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    }
+  ]
+}

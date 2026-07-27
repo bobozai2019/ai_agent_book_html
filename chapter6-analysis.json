@@ -1,0 +1,466 @@
+{
+  "source": "C:\\Users\\MECHREVO\\Downloads\\ai-agent-book-main (1)\\ai-agent-book-main\\book\\chapter6.md",
+  "title": "Agent 的评估",
+  "content_units": 27519,
+  "heading_count": 39,
+  "images": [
+    "images/fig6-1.svg",
+    "images/fig6-2.svg",
+    "images/fig6-3.svg",
+    "images/fig6-4.svg",
+    "images/fig6-5.svg",
+    "images/fig6-6.svg",
+    "images/fig6-7.svg",
+    "images/fig6-8.svg",
+    "images/fig6-9.svg"
+  ],
+  "code_blocks": 2,
+  "table_rows": 22,
+  "sections": [
+    {
+      "level": 1,
+      "title": "Agent 的评估",
+      "line": 1,
+      "end_line": 26,
+      "content_units": 1226,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "一个具体的评估示例",
+      "line": 27,
+      "end_line": 66,
+      "content_units": 678,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "自动评估环境",
+      "line": 67,
+      "end_line": 70,
+      "content_units": 79,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "评估环境的基本组成",
+      "line": 71,
+      "end_line": 86,
+      "content_units": 356,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "工具调用型评估环境",
+      "line": 87,
+      "end_line": 105,
+      "content_units": 440,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "人机交互型评估环境",
+      "line": 106,
+      "end_line": 152,
+      "content_units": 1517,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "评估任务数据集的设计",
+      "line": 153,
+      "end_line": 162,
+      "content_units": 477,
+      "interaction_hints": [
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "任务数据集设计的核心挑战",
+      "line": 163,
+      "end_line": 174,
+      "content_units": 931,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "任务描述的精确性设计",
+      "line": 175,
+      "end_line": 192,
+      "content_units": 731,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "任务复杂度的层次化设计",
+      "line": 193,
+      "end_line": 200,
+      "content_units": 342,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "可验证性与客观性保障",
+      "line": 201,
+      "end_line": 218,
+      "content_units": 623,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "任务分布的系统性设计",
+      "line": 219,
+      "end_line": 222,
+      "content_units": 220,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "数据质量控制与迭代改进",
+      "line": 223,
+      "end_line": 234,
+      "content_units": 736,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "评估指标体系",
+      "line": 235,
+      "end_line": 273,
+      "content_units": 1717,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "自动化评估方法",
+      "line": 274,
+      "end_line": 279,
+      "content_units": 207,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "LLM-as-a-Judge：自动化评估的核心",
+      "line": 280,
+      "end_line": 396,
+      "content_units": 3017,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "配对比较与模型排名",
+      "line": 397,
+      "end_line": 416,
+      "content_units": 1188,
+      "interaction_hints": [
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "评估驱动的模型选型",
+      "line": 417,
+      "end_line": 420,
+      "content_units": 38,
+      "interaction_hints": [
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "选型的关键维度",
+      "line": 421,
+      "end_line": 439,
+      "content_units": 726,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Agent 系统的成本分析",
+      "line": 440,
+      "end_line": 489,
+      "content_units": 1550,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "评估驱动的持续迭代",
+      "line": 490,
+      "end_line": 515,
+      "content_units": 1024,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "评估结果的统计显著性",
+      "line": 516,
+      "end_line": 529,
+      "content_units": 1131,
+      "interaction_hints": [
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Agent 的可观测性",
+      "line": 530,
+      "end_line": 558,
+      "content_units": 1335,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "从 Benchmark 报告到系统改进",
+      "line": 559,
+      "end_line": 568,
+      "content_units": 357,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "读懂 Benchmark 报告：发现问题的艺术",
+      "line": 569,
+      "end_line": 580,
+      "content_units": 526,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "从数据到假设：构建改进路线图",
+      "line": 581,
+      "end_line": 590,
+      "content_units": 326,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "从结果到决策：数据驱动的权衡",
+      "line": 591,
+      "end_line": 604,
+      "content_units": 514,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "持续迭代：从第一次改进到系统演化",
+      "line": 605,
+      "end_line": 626,
+      "content_units": 834,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "从外部评估到内部评估：生产级 Agent 的评估基础设施",
+      "line": 627,
+      "end_line": 630,
+      "content_units": 143,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "消融基础设施：理解每个特性的真实贡献",
+      "line": 631,
+      "end_line": 636,
+      "content_units": 337,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "ablation switches, evidence inspector, or token budget"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "AB 测试方法论：区分机制与目标",
+      "line": 637,
+      "end_line": 648,
+      "content_units": 471,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "双层特性开关系统",
+      "line": 649,
+      "end_line": 658,
+      "content_units": 343,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "提示词敏感性评估",
+      "line": 659,
+      "end_line": 664,
+      "content_units": 208,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "隐私感知的分析作为评估基础",
+      "line": 665,
+      "end_line": 670,
+      "content_units": 214,
+      "interaction_hints": [
+        "risk simulation with permission and approval controls"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "从外部到内部：评估思维的转变",
+      "line": 671,
+      "end_line": 674,
+      "content_units": 194,
+      "interaction_hints": [
+        "component assembly or layered stack"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "仿真环境：从评估到后训练的桥梁",
+      "line": 675,
+      "end_line": 694,
+      "content_units": 1031,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "保真度权衡与领域随机化",
+      "line": 695,
+      "end_line": 700,
+      "content_units": 283,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "本章小结",
+      "line": 701,
+      "end_line": 712,
+      "content_units": 448,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "思考题",
+      "line": 713,
+      "end_line": 722,
+      "content_units": 614,
+      "interaction_hints": [
+        "synchronized comparison or decision matrix"
+      ]
+    }
+  ]
+}

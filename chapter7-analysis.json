@@ -1,0 +1,384 @@
+{
+  "source": "C:\\Users\\MECHREVO\\Downloads\\ai-agent-book-main (1)\\ai-agent-book-main\\book\\chapter7.md",
+  "title": "模型后训练",
+  "content_units": 37043,
+  "heading_count": 30,
+  "images": [
+    "images/fig7-1.svg",
+    "images/fig7-2.svg",
+    "images/fig7-3.svg",
+    "images/fig7-4.svg",
+    "images/fig7-5.svg",
+    "images/fig7-6.svg",
+    "images/fig7-7.svg",
+    "images/fig7-8.svg",
+    "images/fig7-9.svg",
+    "images/fig7-10.svg",
+    "images/fig7-11.svg",
+    "images/fig7-12.svg",
+    "images/fig7-13.svg",
+    "images/fig7-14.svg",
+    "images/fig7-15.svg",
+    "images/fig7-16.svg",
+    "images/fig7-17.svg",
+    "images/fig7-18.svg",
+    "images/fig7-19.svg",
+    "images/fig7-20.svg"
+  ],
+  "code_blocks": 0,
+  "table_rows": 30,
+  "sections": [
+    {
+      "level": 1,
+      "title": "模型后训练",
+      "line": 1,
+      "end_line": 24,
+      "content_units": 1259,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "预训练、SFT、RL：三阶段全景",
+      "line": 25,
+      "end_line": 36,
+      "content_units": 232,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "预训练在做什么：预测下一个词",
+      "line": 37,
+      "end_line": 46,
+      "content_units": 401,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "SFT 的本质：换了数据的“预测下一个词”",
+      "line": 47,
+      "end_line": 59,
+      "content_units": 829,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "为什么必须先 SFT 后 RL，而不是反过来",
+      "line": 60,
+      "end_line": 69,
+      "content_units": 469,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "SFT 与 RL 的本质区别（本章最重要的一张表）",
+      "line": 70,
+      "end_line": 100,
+      "content_units": 1744,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "从经典 RL Agent 到现代 Agent `[可选阅读]`",
+      "line": 101,
+      "end_line": 102,
+      "content_units": 0,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "Agent 与环境的交互",
+      "line": 103,
+      "end_line": 136,
+      "content_units": 1178,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "两种 Agent 范式：从 MDP 到 LLM+RL",
+      "line": 137,
+      "end_line": 228,
+      "content_units": 3790,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "模型预训练基础 `[可选阅读]`",
+      "line": 229,
+      "end_line": 261,
+      "content_units": 1424,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "SFT（监督微调）",
+      "line": 262,
+      "end_line": 303,
+      "content_units": 2001,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "何时选择 SFT，何时选择 RL",
+      "line": 304,
+      "end_line": 321,
+      "content_units": 888,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "单轮强化学习：记忆与泛化的对照",
+      "line": 322,
+      "end_line": 362,
+      "content_units": 1838,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "RLHF：从人类偏好到奖励模型",
+      "line": 363,
+      "end_line": 396,
+      "content_units": 2126,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "risk simulation with permission and approval controls"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "强化学习算法比较",
+      "line": 397,
+      "end_line": 445,
+      "content_units": 1934,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "数据与环境：比算法更重要的事",
+      "line": 446,
+      "end_line": 449,
+      "content_units": 185,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "环境：模型练习的场地",
+      "line": 450,
+      "end_line": 459,
+      "content_units": 421,
+      "interaction_hints": [
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "数据：最关键的一环，且质量胜过一切",
+      "line": 460,
+      "end_line": 475,
+      "content_units": 933,
+      "interaction_hints": [
+        "component assembly or layered stack"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "那什么时候才轮到算法？",
+      "line": 476,
+      "end_line": 479,
+      "content_units": 174,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "从单轮到多轮：信用分配与奖励设计",
+      "line": 480,
+      "end_line": 481,
+      "content_units": 0,
+      "interaction_hints": [
+        "guided example followed by a short retrieval check"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "多轮任务的核心挑战",
+      "line": 482,
+      "end_line": 491,
+      "content_units": 286,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "奖励信号的密度与范式",
+      "line": 492,
+      "end_line": 543,
+      "content_units": 2319,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "过程奖励 vs 结果奖励：多轮任务的关键选择",
+      "line": 544,
+      "end_line": 579,
+      "content_units": 2078,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "奖励结果，约束过程：验证路径惩罚（RLVP）与部分奖励",
+      "line": 580,
+      "end_line": 633,
+      "content_units": 2862,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "risk simulation with permission and approval controls"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "RL 学习工具调用",
+      "line": 634,
+      "end_line": 684,
+      "content_units": 2388,
+      "interaction_hints": [
+        "component assembly or layered stack",
+        "stepper, animated trace, or feedback loop",
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "提升样本效率的前沿探索",
+      "line": 685,
+      "end_line": 692,
+      "content_units": 528,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "On-Policy Distillation：兼得 SFT 与 RL 之长",
+      "line": 693,
+      "end_line": 710,
+      "content_units": 1384,
+      "interaction_hints": [
+        "synchronized comparison or decision matrix",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "后训练完整图景与实践要点",
+      "line": 711,
+      "end_line": 733,
+      "content_units": 1293,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "本章小结",
+      "line": 734,
+      "end_line": 752,
+      "content_units": 629,
+      "interaction_hints": [
+        "ablation switches, evidence inspector, or token budget",
+        "tool-call debugger with request, result, and error states"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "思考题",
+      "line": 753,
+      "end_line": 766,
+      "content_units": 1121,
+      "interaction_hints": [
+        "stepper, animated trace, or feedback loop",
+        "ablation switches, evidence inspector, or token budget",
+        "risk simulation with permission and approval controls",
+        "tool-call debugger with request, result, and error states"
+      ]
+    }
+  ]
+}
